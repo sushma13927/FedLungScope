@@ -1,4 +1,4 @@
-# 🫁 FedLungScope
+# 🫁 FedLungScope : http://fedlungscope-2rvejkhvnxeqzdqprsms4p.streamlit.app/#fed-lung-scope
 ### Privacy-Preserving Federated Machine Learning for Chest X-Ray Triage & Disease Assessment
 Upload a chest X-ray and get a **condition (Normal / Pneumonia / Tuberculosis)**, a **confidence score**, an
 estimated **severity (Mild / Moderate / Severe)**, a plain-language description of **where and how the lungs are affected**
