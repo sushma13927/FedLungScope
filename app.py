@@ -3,6 +3,7 @@ app.py - FedLungScope: Privacy-Preserving Federated ML for Chest X-Ray Triage & 
 Run:  streamlit run app.py --server.port 8501 --server.address 0.0.0.0 --server.enableCORS false
 """
 import json
+import subprocess
 import sys
 from pathlib import Path
 
@@ -29,6 +30,21 @@ CONF_THRESHOLD = 0.65
 COLORS = {"Normal": "#16a34a", "Pneumonia": "#ea580c", "Tuberculosis": "#dc2626", "Uncertain": "#ca8a04"}
 # Opacity ratio that counts as "extensive" for each condition (used for severity grading)
 RATIO_SCALE = {"Normal": 0.15, "Pneumonia": 0.25, "Tuberculosis": 0.12}
+
+
+# ------------------------------------------------------------------ first-run training (for cloud deploys)
+def ensure_model():
+    """If no trained model exists (fresh deploy), generate demo data and train the federated model."""
+    if (ROOT / "models" / "global_model.pkl").exists():
+        return
+    with st.spinner("First run: generating demo data and training the federated model (about 15 s)..."):
+        (ROOT / "models").mkdir(exist_ok=True)
+        (ROOT / "metrics").mkdir(exist_ok=True)
+        for script in ("src/generate_demo_data.py", "src/federated_train.py"):
+            subprocess.run([sys.executable, script], cwd=ROOT, check=True)
+
+
+ensure_model()
 
 
 # ------------------------------------------------------------------ cached loaders
