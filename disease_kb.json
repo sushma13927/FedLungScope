@@ -1,0 +1,42 @@
+{
+  "Normal": {
+    "overview": "No significant abnormal pattern was detected. Both lung fields look clear, with normal vascular markings and no focal or widespread opacity. A normal screening result does not rule out early disease.",
+    "symptoms": ["Usually none related to the lungs", "If symptoms such as cough or fever persist, they still deserve a clinical review"],
+    "affected_region": "No lung region flagged",
+    "typical_xray_signs": ["Clear, dark lung fields", "Sharp costophrenic angles", "Normal heart size and mediastinum"],
+    "follow_up_tests": ["Routine clinical review if symptomatic", "Repeat X-ray only if symptoms persist or worsen", "Annual screening if in a high-risk group"],
+    "urgency": "Routine",
+    "severity_notes": {
+      "None": "No abnormal opacity pattern detected.",
+      "Mild": "Slight non-specific density; likely normal variation, correlate clinically.",
+      "Moderate": "Unexpected density for a 'normal' read; manual review advised.",
+      "Severe": "Unexpected density for a 'normal' read; manual review advised."
+    }
+  },
+  "Pneumonia": {
+    "overview": "Pneumonia is an infection that inflames the air sacs (alveoli) in one or both lungs. The sacs fill with fluid or pus, which shows up on an X-ray as white, cloudy patches (consolidation). It can be bacterial, viral or fungal.",
+    "symptoms": ["Cough, often with phlegm", "Fever, chills and sweating", "Shortness of breath", "Sharp chest pain when breathing or coughing", "Fatigue and loss of appetite"],
+    "affected_region": "Usually the middle or lower zones of one lung (lobar) or both lungs (bronchopneumonia)",
+    "typical_xray_signs": ["Patchy or confluent white consolidation", "Air bronchograms inside the opacity", "Hazy 'ground-glass' lung fields", "Possible pleural effusion"],
+    "follow_up_tests": ["Doctor's examination and oxygen saturation (SpO2)", "Complete blood count and CRP", "Sputum culture / Gram stain", "Blood culture if severe", "Repeat chest X-ray or CT in 6 to 8 weeks to confirm resolution"],
+    "urgency": "Prompt medical review (same day if breathless or SpO2 is low)",
+    "severity_notes": {
+      "Mild": "Small, localised patch. Often manageable with outpatient treatment under medical advice.",
+      "Moderate": "Larger or multiple opacities. Needs prompt clinical assessment and probable antibiotics.",
+      "Severe": "Extensive or bilateral involvement. Urgent evaluation; hospital admission may be required."
+    }
+  },
+  "Tuberculosis": {
+    "overview": "Tuberculosis (TB) is a bacterial infection (Mycobacterium tuberculosis) that mainly affects the lungs. It spreads through the air and develops slowly. On X-ray it often leaves nodules, scarring and sometimes cavities (hollow spaces) in the upper lungs.",
+    "symptoms": ["Cough lasting more than 2 to 3 weeks", "Coughing up blood-tinged sputum", "Night sweats and low-grade fever", "Unexplained weight loss", "Persistent tiredness and chest pain"],
+    "affected_region": "Typically the upper zones / apices of one or both lungs",
+    "typical_xray_signs": ["Upper-zone nodular or fibrotic opacities", "Ring-shaped cavities", "Volume loss and fibrotic streaks", "Possible hilar lymph node enlargement"],
+    "follow_up_tests": ["Sputum smear microscopy (AFB) x2", "CBNAAT / GeneXpert MTB/RIF test", "Sputum culture and drug-susceptibility test", "Mantoux (TST) or IGRA test", "HIV and diabetes screening; CT chest if unclear", "Notify local TB programme if confirmed"],
+    "urgency": "Urgent. Seek a doctor and avoid close contact until TB is excluded",
+    "severity_notes": {
+      "Mild": "Limited minimal nodular change. Needs confirmatory sputum testing.",
+      "Moderate": "Multiple nodules or an early cavity. Prompt confirmatory testing and specialist referral.",
+      "Severe": "Extensive or bilateral cavitary disease. Likely infectious; urgent specialist care and isolation advice."
+    }
+  }
+}
